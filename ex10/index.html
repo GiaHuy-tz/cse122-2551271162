@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Liên hệ với chúng tôi</title>
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      padding: 40px 20px;
+      background-color: #eef2f7;
+      font-family: "Segoe UI", Tahoma, Arial, sans-serif;
+      color: #0f172a;
+    }
+
+    /* Khung thẻ form */
+    .the-form {
+      width: 660px;
+      max-width: 100%;
+      margin: 0 auto;
+      background-color: #ffffff;
+      border-radius: 12px;
+      overflow: hidden;
+      box-shadow: 0 10px 30px rgba(15, 23, 42, 0.12);
+    }
+
+    /* Đầu thẻ form */
+    .the-form header {
+      background-color: #0f766e;
+      color: #ffffff;
+      padding: 20px 26px;
+    }
+
+    .the-form header h2 {
+      margin: 0 0 6px;
+      font-size: 22px;
+      line-height: 1.3;
+    }
+
+    .the-form header p {
+      margin: 0;
+      font-size: 13px;
+      color: rgba(255, 255, 255, 0.85);
+    }
+
+    form {
+      padding: 22px 26px 26px;
+    }
+
+    /* Hàng 2 cột */
+    .dong-2-cot {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 16px;
+      margin-bottom: 16px;
+    }
+
+    .truong {
+      display: flex;
+      flex-direction: column;
+      margin-bottom: 16px;
+    }
+
+    .dong-2-cot .truong {
+      margin-bottom: 0;
+    }
+
+    label {
+      font-size: 13px;
+      font-weight: 600;
+      color: #334155;
+      margin-bottom: 6px;
+    }
+
+    input[type="text"],
+    input[type="email"],
+    input[type="tel"],
+    select,
+    textarea {
+      width: 100%;
+      padding: 10px 12px;
+      border: 1px solid #cbd5e1;
+      border-radius: 8px;
+      background-color: #ffffff;
+      font-family: inherit;
+      font-size: 14px;
+      color: #0f172a;
+    }
+
+    input:focus,
+    select:focus,
+    textarea:focus {
+      outline: none;
+      border-color: #0f766e;
+      box-shadow: 0 0 0 3px rgba(15, 118, 110, 0.15);
+    }
+
+    textarea {
+      resize: vertical;
+      line-height: 1.5;
+    }
+
+    /* Hàng checkbox đồng ý nhận email */
+    .dong-dong-y {
+      display: flex;
+      justify-content: flex-end;
+      align-items: center;
+      gap: 8px;
+      margin: 4px 0 18px;
+    }
+
+    .dong-dong-y input[type="checkbox"] {
+      width: 16px;
+      height: 16px;
+      margin: 0;
+      accent-color: #0f766e;
+      cursor: pointer;
+    }
+
+    .dong-dong-y label {
+      margin: 0;
+      font-size: 13px;
+      font-weight: 400;
+      color: #475569;
+      cursor: pointer;
+    }
+
+    /* Hai nút bấm */
+    .dong-nut {
+      display: flex;
+      gap: 12px;
+    }
+
+    .nut {
+      padding: 11px 22px;
+      border: none;
+      border-radius: 8px;
+      font-family: inherit;
+      font-size: 14px;
+      font-weight: 600;
+      cursor: pointer;
+    }
+
+    .nut-gui {
+      background-color: #0f766e;
+      color: #ffffff;
+    }
+
+    .nut-gui:hover {
+      background-color: #0d665f;
+    }
+
+    .nut-nhap-lai {
+      background-color: #e2e8f0;
+      color: #1e293b;
+    }
+
+    .nut-nhap-lai:hover {
+      background-color: #d3dbe6;
+    }
+  </style>
+</head>
+<body>
+  <article class="the-form">
+    <header>
+      <h2>Liên hệ với chúng tôi</h2>
+      <p>Vui lòng điền thông tin bên dưới, chúng tôi sẽ phản hồi trong 24 giờ.</p>
+    </header>
+
+    <form action="#" method="post">
+      <div class="dong-2-cot">
+        <div class="truong">
+          <label for="ho-ten">Họ và tên</label>
+          <input type="text" id="ho-ten" name="ho-ten">
+        </div>
+        <div class="truong">
+          <label for="email">Email</label>
+          <input type="email" id="email" name="email">
+        </div>
+      </div>
+
+      <div class="dong-2-cot">
+        <div class="truong">
+          <label for="so-dien-thoai">Số điện thoại</label>
+          <input type="tel" id="so-dien-thoai" name="so-dien-thoai">
+        </div>
+        <div class="truong">
+          <label for="chu-de">Chủ đề</label>
+          <select id="chu-de" name="chu-de">
+            <option value="khoa-hoc">Hỏi về khoá học</option>
+            <option value="ky-thuat">Hỗ trợ kỹ thuật</option>
+            <option value="khac">Khác</option>
+          </select>
+        </div>
+      </div>
+
+      <div class="truong">
+        <label for="noi-dung">Nội dung</label>
+        <textarea id="noi-dung" name="noi-dung" rows="4"></textarea>
+      </div>
+
+      <div class="dong-dong-y">
+        <input type="checkbox" id="dong-y-email" name="dong-y-email">
+        <label for="dong-y-email">Tôi đồng ý nhận email phản hồi.</label>
+      </div>
+
+      <div class="dong-nut">
+        <button type="submit" class="nut nut-gui">Gửi liên hệ</button>
+        <button type="reset" class="nut nut-nhap-lai">Nhập lại</button>
+      </div>
+    </form>
+  </article>
+</body>
+</html>
