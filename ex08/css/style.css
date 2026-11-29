@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ai? Cái gì? Ở đâu? ...</title>
+    <link rel="stylesheet" href="css/style.css">
+    <style>
+        html {
+    scroll-behavior: smooth;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 20px 16px;
+    background: #fff;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 13px;
+    color: #333;
+}
+
+.container {
+    max-width: 1000px;
+    margin: 0 auto;
+    background: #fff;
+    border: 1px solid #dce8f2;
+    border-radius: 6px;
+    box-shadow: 0 0 14px rgba(120, 150, 180, 0.35);
+    overflow: hidden;
+}
+
+/* ----- Tiêu đề trang ----- */
+.masthead {
+    padding: 14px 22px;
+    background: #fff;
+    border-bottom: 2px solid #1566c1;
+}
+
+.masthead h1 {
+    margin: 0;
+    color: #1566c1;
+    font-size: 24px;
+}
+
+/* ----- Bố cục 2 cột: menu 210px + nội dung ----- */
+.layout {
+    display: grid;
+    grid-template-columns: 210px 1fr;
+}
+
+/* ----- Menu dọc bên trái ----- */
+.sidebar {
+    padding: 18px 16px;
+    background: #f5fafe;
+    border-right: 1px solid #e6eff8;
+}
+
+.sidebar h2 {
+    margin: 0 0 14px;
+    font-size: 10px;
+    font-weight: bold;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: #8b9aa6;
+}
+
+.sidebar ul {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+.sidebar li {
+    margin-bottom: 10px;
+}
+
+.sidebar a {
+    font-size: 13px;
+    line-height: 1.4;
+    color: #1d72c7;
+    text-decoration: none;
+}
+
+.sidebar a:hover {
+    text-decoration: underline;
+}
+
+/* ----- Vùng nội dung chính ----- */
+main {
+    padding: 24px 18px 0;
+}
+
+.category {
+    margin-bottom: 18px;
+    scroll-margin-top: 8px;
+}
+
+.category > h2 {
+    margin: 0;
+    padding: 6px 12px 7px;
+    background: #1566c1;
+    border-radius: 5px;
+    color: #fff;
+    font-size: 14px;
+    font-weight: normal;
+}
+
+.entry {
+    overflow: hidden;
+    padding: 14px 0 10px 6px;
+}
+
+.entry + .entry {
+    border-top: 1px dotted #ccc;
+}
+
+.entry h3 {
+    margin: 0 0 6px;
+    font-size: 14px;
+    line-height: 1.35;
+}
+
+.entry h3 a {
+    color: #1566c1;
+    text-decoration: none;
+}
+
+.entry h3 a:hover {
+    text-decoration: underline;
+}
+
+.entry p {
+    margin: 0;
+    font-size: 13px;
+    line-height: 1.55;
+    color: #444;
+}
+
+.entry img {
+    float: right;
+    width: 140px;
+    height: auto;
+    margin: 0 0 8px 14px;
+}
+
+.back-top {
+    display: block;
+    padding: 6px 0;
+    border-top: 1px dotted #ccc;
+    text-align: right;
+    font-size: 11px;
+    color: #1566c1;
+    text-decoration: none;
+}
+
+.back-top:hover {
+    text-decoration: underline;
+}
+
+/* ----- Chân trang ----- */
+.page-footer {
+    padding: 10px 18px;
+    border-top: 1px solid #e6eff8;
+    text-align: center;
+    font-size: 11px;
+    color: #8a9aa8;
+}
+
+.page-footer p {
+    margin: 2px 0;
+}
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header class="masthead" id="otop">
+            <h1>Ai? Cái gì? Ở đâu? ...</h1>
+        </header>
+
+        <div class="layout">
+            <nav class="sidebar">
+                <h2>Chuyên mục</h2>
+                <ul>
+                    <li><a href="#tinh-yeu">Tình yêu và gia đình</a></li>
+                    <li><a href="#suc-khoe">Sức khỏe</a></li>
+                    <li><a href="#du-lich">Du lịch</a></li>
+                    <li><a href="#am-thuc">Ẩm thực</a></li>
+                    <li><a href="#am-nhac">Âm nhạc</a></li>
+                </ul>
+            </nav>
+
+            <main>
+                <section class="category" id="tinh-yeu">
+                    <h2>Tình yêu và gia đình</h2>
+
+                    <article class="entry">
+                        <h3><a href="#">Trầu cau</a></h3>
+                        <img src="images/traucau.jpg" alt="Mâm trầu cau">
+                        <p>Tình yêu là gì? Là luôn nghĩ về một người, sẵn sàng chia sẻ mọi buồn vui và cùng nhau vượt qua khó khăn trong cuộc sống. Tình yêu chân thành xuất phát từ trái tim sẽ bền vững theo thời gian.</p>
+                    </article>
+
+                    <article class="entry">
+                        <h3><a href="#">Xây dựng hạnh phúc gia đình qua những bữa cơm hằng ngày</a></h3>
+                        <img src="images/comtrua.jpg" alt="Bữa cơm gia đình">
+                        <p>Nếu đem hạnh phúc gia đình chỉ trong những bữa cơm thì quá đơn giản. Nhưng chính những bữa cơm sum họp lại là sợi dây gắn kết các thành viên, nơi mọi người chia sẻ niềm vui, nỗi buồn và sự quan tâm dành cho nhau.</p>
+                    </article>
+
+                    <a class="back-top" href="#otop">Về đầu trang</a>
+                </section>
+
+                <section class="category" id="suc-khoe">
+                    <h2>Sức khỏe</h2>
+
+                    <article class="entry">
+                        <h3><a href="#">10 lời khuyên trong dinh dưỡng</a></h3>
+                        <img src="images/Suc_khoe_03.jpg" alt="Rau củ tươi">
+                        <p>Cơ thể chúng ta cần được cung cấp đầy đủ chất dinh dưỡng để nâng cao sức khỏe và sức đề kháng. Hãy ăn uống khoa học, đủ chất, hạn chế đồ ăn nhanh và nhớ uống đủ nước mỗi ngày.</p>
+                    </article>
+
+                    <article class="entry">
+                        <h3><a href="#">Làm sao để bỏ thuốc lá?</a></h3>
+                        <img src="images/nosmoke.jpg" alt="Biển cấm hút thuốc lá">
+                        <p>Sức khỏe của chính bạn. Không hút thuốc là lựa chọn đầu tiên nếu bạn muốn có một cuộc sống khỏe mạnh, sống lâu. Hãy bắt đầu ngay hôm nay vì bản thân và những người thân yêu.</p>
+                    </article>
+
+                    <a class="back-top" href="#otop">Về đầu trang</a>
+                </section>
+
+                <section class="category" id="am-thuc">
+                    <h2>Ẩm thực</h2>
+
+                    <article class="entry">
+                        <h3><a href="#">Các món ăn dân dã</a></h3>
+                        <img src="images/Am_thuc.jpg" alt="Món ăn dân dã">
+                        <p>Cuộc sống càng hiện đại, con người càng muốn tìm về những món ăn dân dã, mộc mạc. Món ngon Hà Nội, các món ăn dân dã ở miền Tây... đều mang hương vị thân thương của quê hương.</p>
+                    </article>
+
+                    <a class="back-top" href="#otop">Về đầu trang</a>
+                </section>
+
+                <section class="category" id="am-nhac">
+                    <h2>Âm nhạc</h2>
+
+                    <article class="entry">
+                        <h3><a href="#">Nhạc thiếu nhi</a></h3>
+                        <img src="images/nhac_thieu_nhi.jpg" alt="Bé hát nhạc thiếu nhi">
+                        <p>Những ca khúc thiếu nhi ngộ nghĩnh, đáng yêu về thế giới tuổi thơ, giúp các bé vui chơi, học hát và nuôi dưỡng tâm hồn.</p>
+                    </article>
+
+                    <article class="entry">
+                        <h3><a href="#">Dân ca</a></h3>
+                        <img src="images/Nhac_dan_ca.jpg" alt="Làn điệu dân ca">
+                        <p>Mỗi vùng miền đều có làn điệu dân ca mang đậm bản sắc văn hóa Việt Nam. Những câu hát dân ca được truyền từ đời này sang đời khác, gửi gắm tình yêu quê hương, đất nước.</p>
+                    </article>
+
+                    <a class="back-top" href="#otop">Về đầu trang</a>
+                </section>
+            </main>
+        </div>
+
+        <footer class="page-footer">
+            <p>Địa chỉ: 65 Huỳnh Thúc Kháng, Quận 1, TP.HCM &middot; Email: info@example.com.vn</p>
+            <p>&copy; 2026 Cổng thông tin Ai? Cái gì? Ở đâu?</p>
+        </footer>
+    </div>
+</body>
+</html>
