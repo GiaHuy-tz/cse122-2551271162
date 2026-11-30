@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Thư viện ảnh Việt Nam</title>
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+
+    body.thu-vien {
+      margin: 0 auto;
+      max-width: 1000px;
+      padding: 40px 16px;
+      background-color: #0f172a;
+      color: #e2e8f0;
+      font-family: "Segoe UI", Arial, sans-serif;
+    }
+
+    .thu-vien h1 {
+      margin: 0 0 8px;
+      text-align: center;
+      font-size: 26px;
+      letter-spacing: 0.5px;
+    }
+
+    .thu-vien .mo-ta {
+      margin: 0 0 28px;
+      text-align: center;
+      font-size: 14px;
+      color: #94a3b8;
+    }
+
+    .luoi-anh {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 18px;
+    }
+
+    .luoi-anh figure {
+      margin: 0;
+      background-color: #1e293b;
+      border: 1px solid #334155;
+      border-radius: 10px;
+      overflow: hidden;
+    }
+
+    .luoi-anh img {
+      display: block;
+      width: 100%;
+      height: 170px;
+      object-fit: cover;
+    }
+
+    .luoi-anh figcaption {
+      padding: 10px 14px 12px;
+      font-size: 14px;
+      color: #ffffff;
+    }
+  </style>
+</head>
+<body class="thu-vien">
+  <h1>Thư viện ảnh Việt Nam</h1>
+  <p class="mo-ta">Bộ sưu tập 6 danh thắng tiêu biểu — minh họa theo figure / figcaption.</p>
+
+  <div class="luoi-anh">
+    <figure>
+      <img src="images/1-vinh-ha-long.jpg" alt="Vịnh Hạ Long">
+      <figcaption>Hình 1. Vịnh Hạ Long</figcaption>
+    </figure>
+    <figure>
+      <img src="images/2-son-doong.jpg" alt="Hang Sơn Đoòng">
+      <figcaption>Hình 2. Hang Sơn Đoòng</figcaption>
+    </figure>
+    <figure>
+      <img src="images/3-thac-ban-gioc.jpg" alt="Thác Bản Giốc">
+      <figcaption>Hình 3. Thác Bản Giốc</figcaption>
+    </figure>
+    <figure>
+      <img src="images/4-fansipan.jpg" alt="Fansipan">
+      <figcaption>Hình 4. Fansipan</figcaption>
+    </figure>
+    <figure>
+      <img src="images/5-mekong.jpg" alt="Đồng bằng sông Cửu Long">
+      <figcaption>Hình 5. Đồng bằng sông Cửu Long</figcaption>
+    </figure>
+    <figure>
+      <img src="images/6-phong-nha.jpg" alt="Động Phong Nha">
+      <figcaption>Hình 6. Động Phong Nha</figcaption>
+    </figure>
+  </div>
+</body>
+</html>
