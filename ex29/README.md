@@ -1,0 +1,31 @@
+# Bài 29: Bảng dữ liệu sinh viên & Phân trang (`ex29`)
+
+## Giới thiệu
+Xây dựng bảng kết quả học tập của sinh viên có khả năng cuộn ngang trên màn hình nhỏ (`table-responsive`), tiêu đề bảng nền tối (`data-bs-theme="dark"`), huy hiệu trạng thái và thanh phân trang tương tác.
+
+## Công nghệ
+- **HTML5**: Bảng ngữ nghĩa với `<th scope="col">`, thanh điều hướng phân trang với `aria-label` và `aria-current="page"`.
+- **Bootstrap 6 (`6.0.0-alpha.2`)**: `card`, `badge`, `table`, `table-striped`, `table-hover`, `pagination`.
+- **CSS3**: Biến `:root`, giới hạn `.container` tối đa `960px`, hỗ trợ `:focus-visible` cho `.page-link` và `@media (prefers-color-scheme: dark)`.
+- **JavaScript (ES Module)**: Cập nhật trạng thái trang hiện tại, lớp `.active`, và trạng thái `disabled` của nút Trước/Sau khi người dùng bấm phân trang.
+
+## Cách chạy
+1. Mở tệp `ex29/index.html` trên trình duyệt hoặc chạy qua **Live Server**.
+2. Bấm vào các số trang (`1`, `2`, `3`) hoặc nút **Trước** / **Sau** để kiểm tra hiệu ứng chuyển trạng thái phân trang.
+
+## Cấu trúc thư mục
+```text
+ex29/
+├── index.html
+├── README.md
+└── css/
+    └── style.css
+```
+
+## Tác giả
+- **Sinh viên**: Gia Huy (`GiaHuy-tz`)
+- **Mã sinh viên**: `2551271162`
+
+## Ảnh minh họa
+Giao diện gồm thẻ chứa bảng kết quả học tập 5 sinh viên với nhãn trạng thái **Đạt** (`theme-success`) / **Thi lại** (`theme-warning`) và thanh phân trang căn giữa phía dưới.
+*(Ghi chú: Các ID `#nut-truoc`, `#nut-sau` và thuộc tính `data-trang` được giữ theo cấu trúc bài tập.)*
