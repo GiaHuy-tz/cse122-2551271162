@@ -1,0 +1,48 @@
+:root {
+    --card-img-height: 180px;
+    --transition-duration: 0.25s;
+    --focus-ring-color: #0d6efd;
+    --dark-bg: #121417;
+    --dark-surface: #1e2228;
+    --dark-text: #e9ecef;
+    --dark-muted: #adb5bd;
+}
+
+.card-img-top {
+    height: var(--card-img-height);
+    object-fit: cover;
+    transition: transform var(--transition-duration) ease;
+}
+
+.card:hover .card-img-top,
+.card:focus-within .card-img-top {
+    transform: scale(1.03);
+}
+
+.card {
+    overflow: hidden;
+}
+
+.nav-link:focus-visible,
+.btn-outline:focus-visible,
+.btn-icon:focus-visible {
+    outline: 2px solid var(--focus-ring-color);
+    outline-offset: 2px;
+}
+
+@media (prefers-color-scheme: dark) {
+    body.bg-1 {
+        background-color: var(--dark-bg);
+        color: var(--dark-text);
+    }
+
+    section.bg-white,
+    .card {
+        background-color: var(--dark-surface);
+        color: var(--dark-text);
+    }
+
+    .fg-3 {
+        color: var(--dark-muted);
+    }
+}
