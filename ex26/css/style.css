@@ -1,0 +1,41 @@
+:root {
+    --club-card-max-width: 720px;
+    --transition-duration: 0.2s;
+    --focus-ring-color: #198754;
+    --dark-bg: #121417;
+    --dark-surface: #1e2228;
+    --dark-text: #e9ecef;
+    --dark-border: #343a40;
+}
+
+.club-card {
+    max-width: var(--club-card-max-width);
+}
+
+.form-control:focus-visible,
+.radio:focus-visible,
+.check:focus-visible,
+.btn-solid:focus-visible {
+    outline: 2px solid var(--focus-ring-color);
+    outline-offset: 2px;
+    transition: outline-offset var(--transition-duration) ease;
+}
+
+@media (prefers-color-scheme: dark) {
+    body.bg-1 {
+        background-color: var(--dark-bg);
+        color: var(--dark-text);
+    }
+
+    .club-card {
+        background-color: var(--dark-surface);
+        color: var(--dark-text);
+        border-color: var(--dark-border);
+    }
+
+    .form-control {
+        background-color: var(--dark-bg);
+        color: var(--dark-text);
+        border-color: var(--dark-border);
+    }
+}
