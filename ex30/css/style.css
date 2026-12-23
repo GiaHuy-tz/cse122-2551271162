@@ -1,0 +1,49 @@
+:root {
+    --sidebar-width: 230px;
+    --progress-height: 6px;
+    --transition-duration: 0.25s;
+    --focus-ring-color: #0d6efd;
+    --dark-bg: #121417;
+    --dark-surface: #1e2228;
+    --dark-text: #e9ecef;
+    --dark-muted: #adb5bd;
+}
+
+.sidebar {
+    width: var(--sidebar-width);
+}
+
+.progress {
+    --bs-progress-height: var(--progress-height);
+}
+
+.nav-link:focus-visible,
+.btn-solid:focus-visible {
+    outline: 2px solid var(--focus-ring-color);
+    outline-offset: 2px;
+    transition: outline-offset var(--transition-duration) ease;
+}
+
+@media (max-width: 767.98px) {
+    .sidebar {
+        width: 100%;
+    }
+}
+
+@media (prefers-color-scheme: dark) {
+    body.bg-1 {
+        background-color: var(--dark-bg);
+        color: var(--dark-text);
+    }
+
+    .card,
+    .card-header.bg-white,
+    .list-group-item {
+        background-color: var(--dark-surface);
+        color: var(--dark-text);
+    }
+
+    .fg-3 {
+        color: var(--dark-muted);
+    }
+}
