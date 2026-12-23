@@ -31,19 +31,19 @@
 }
 
 @media (prefers-color-scheme: dark) {
-    body.bg-1 {
+    :root:not([data-bs-theme="light"]) body.bg-1 {
         background-color: var(--dark-bg);
         color: var(--dark-text);
     }
 
-    .card,
-    .card-header.bg-white,
-    .list-group-item {
+    :root:not([data-bs-theme="light"]) .card,
+    :root:not([data-bs-theme="light"]) .card-header.bg-white,
+    :root:not([data-bs-theme="light"]) .list-group-item {
         background-color: var(--dark-surface);
         color: var(--dark-text);
     }
 
-    .fg-3 {
+    :root:not([data-bs-theme="light"]) .fg-3 {
         color: var(--dark-muted);
     }
 }

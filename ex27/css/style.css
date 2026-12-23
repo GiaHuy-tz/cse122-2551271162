@@ -31,19 +31,19 @@
 }
 
 @media (prefers-color-scheme: dark) {
-    body.bg-1 {
+    :root:not([data-bs-theme="light"]) body.bg-1 {
         background-color: var(--dark-bg);
         color: var(--dark-text);
     }
 
-    .card,
-    .accordion,
-    .dialog {
+    :root:not([data-bs-theme="light"]) .card,
+    :root:not([data-bs-theme="light"]) .accordion,
+    :root:not([data-bs-theme="light"]) .dialog {
         background-color: var(--dark-surface);
         color: var(--dark-text);
     }
 
-    .fg-3 {
+    :root:not([data-bs-theme="light"]) .fg-3 {
         color: var(--dark-muted);
     }
 }

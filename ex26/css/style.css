@@ -22,18 +22,18 @@
 }
 
 @media (prefers-color-scheme: dark) {
-    body.bg-1 {
+    :root:not([data-bs-theme="light"]) body.bg-1 {
         background-color: var(--dark-bg);
         color: var(--dark-text);
     }
 
-    .club-card {
+    :root:not([data-bs-theme="light"]) .club-card {
         background-color: var(--dark-surface);
         color: var(--dark-text);
         border-color: var(--dark-border);
     }
 
-    .form-control {
+    :root:not([data-bs-theme="light"]) .form-control {
         background-color: var(--dark-bg);
         color: var(--dark-text);
         border-color: var(--dark-border);
