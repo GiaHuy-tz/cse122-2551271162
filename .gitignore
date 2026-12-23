@@ -1,0 +1,15 @@
+# Dependencies & Build
+node_modules/
+dist/
+build/
+
+# OS & Editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Local notes & non-assignment files
+*.docx
+.qoder-office-docx-locks/
+VD java/
