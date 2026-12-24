@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="vi" data-bs-theme="light">
+<html lang="vi">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -11,10 +11,10 @@
     <main class="container">
         <div class="card shadow-sm">
             <div class="card-body p-7">
-                <div class="d-flex justify-content-between align-items-center mb-5">
-                    <h4 class="fw-bold mb-0">Bảng kết quả học tập</h4>
+                <header class="d-flex justify-content-between align-items-center mb-5">
+                    <h1 class="h4 fw-bold mb-0">Bảng kết quả học tập</h1>
                     <span class="badge badge-lg theme-primary">Học kỳ 2 - 2026</span>
-                </div>
+                </header>
 
                 <div class="table-responsive">
                     <table class="table table-striped table-hover align-middle">
@@ -76,19 +76,19 @@
                 <nav aria-label="Phân trang kết quả học tập">
                     <ul class="pagination justify-content-center mb-0">
                         <li class="page-item disabled" id="nut-truoc">
-                            <a class="page-link" href="#" tabindex="-1" aria-disabled="true">Trước</a>
+                            <button type="button" class="page-link" disabled>Trước</button>
                         </li>
                         <li class="page-item active" data-trang="1">
-                            <a class="page-link" href="#" aria-current="page">1</a>
+                            <button type="button" class="page-link" aria-current="page">1</button>
                         </li>
                         <li class="page-item" data-trang="2">
-                            <a class="page-link" href="#">2</a>
+                            <button type="button" class="page-link">2</button>
                         </li>
                         <li class="page-item" data-trang="3">
-                            <a class="page-link" href="#">3</a>
+                            <button type="button" class="page-link">3</button>
                         </li>
                         <li class="page-item" id="nut-sau">
-                            <a class="page-link" href="#">Sau</a>
+                            <button type="button" class="page-link">Sau</button>
                         </li>
                     </ul>
                 </nav>
@@ -101,10 +101,15 @@
         const cacTrang = Array.from(document.querySelectorAll(".pagination .page-item[data-trang]"));
         const nutTruoc = document.getElementById("nut-truoc");
         const nutSau = document.getElementById("nut-sau");
+        const hang = document.querySelectorAll("tbody tr");
+        const soHangMoiTrang = Math.ceil(hang.length / cacTrang.length);
         let trangHienTai = 1;
 
         function capNhatTrang(soTrang) {
             trangHienTai = soTrang;
+            hang.forEach((dong, i) => {
+                dong.hidden = Math.floor(i / soHangMoiTrang) + 1 !== soTrang;
+            });
 
             cacTrang.forEach((muc) => {
                 const link = muc.querySelector(".page-link");
@@ -120,10 +125,12 @@
             const dau = trangHienTai === 1;
             const cuoi = trangHienTai === cacTrang.length;
             nutTruoc.classList.toggle("disabled", dau);
-            nutTruoc.querySelector(".page-link").setAttribute("aria-disabled", dau ? "true" : "false");
+            nutTruoc.querySelector(".page-link").disabled = dau;
             nutSau.classList.toggle("disabled", cuoi);
-            nutSau.querySelector(".page-link").setAttribute("aria-disabled", cuoi ? "true" : "false");
+            nutSau.querySelector(".page-link").disabled = cuoi;
         }
+
+        capNhatTrang(1);
 
         cacTrang.forEach((muc) => {
             muc.querySelector(".page-link").addEventListener("click", (e) => {

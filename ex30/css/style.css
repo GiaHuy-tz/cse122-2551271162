@@ -31,19 +31,28 @@
 }
 
 @media (prefers-color-scheme: dark) {
-    :root:not([data-bs-theme="light"]) body.bg-1 {
-        background-color: var(--dark-bg);
+    :root {
+        color-scheme: dark;
+    }
+
+    :root body.bg-1 {
+        background-color: var(--dark-bg) !important;
         color: var(--dark-text);
     }
 
-    :root:not([data-bs-theme="light"]) .card,
-    :root:not([data-bs-theme="light"]) .card-header.bg-white,
-    :root:not([data-bs-theme="light"]) .list-group-item {
-        background-color: var(--dark-surface);
+    :root .card,
+    :root .card-header.bg-white,
+    :root .list-group-item {
+        background-color: var(--dark-surface) !important;
         color: var(--dark-text);
     }
 
-    :root:not([data-bs-theme="light"]) .fg-3 {
-        color: var(--dark-muted);
+    :root .fg-3 {
+        color: var(--dark-muted) !important;
     }
+}
+
+main :target {
+    outline: 2px solid var(--focus-ring-color);
+    outline-offset: 3px;
 }
