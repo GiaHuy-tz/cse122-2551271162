@@ -7,24 +7,25 @@
     <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
-    <div class="khung-bai">
-        <div class="to-lich" id="ket-qua">
+    <main class="khung-bai" aria-label="Lịch theo ngày">
+        <section class="to-lich" id="ket-qua" aria-label="Tờ lịch" aria-live="polite" aria-atomic="true">
             <div class="nam" id="hien-nam">2026</div>
             <div class="thang" id="hien-thang">Tháng 12</div>
             <div class="ngay" id="hien-ngay">24</div>
             <div class="thu" id="hien-thu">Thứ Năm</div>
-        </div>
-        <p class="chao" id="loi-chao">Chào buổi sáng!</p>
-        <form id="form-lich">
+        </section>
+        <p class="chao" id="loi-chao" aria-live="polite">Chào buổi sáng!</p>
+        <form id="form-lich" novalidate>
             <label for="ngay">Ngày</label>
-            <input type="number" id="ngay" value="24" min="1" max="31">
+            <input type="number" required aria-describedby="loi" id="ngay" value="24" min="1" max="31">
             <label for="thang">Tháng</label>
-            <input type="number" id="thang" value="12" min="1" max="12">
+            <input type="number" required aria-describedby="loi" id="thang" value="12" min="1" max="12">
             <label for="nam">Năm</label>
-            <input type="number" id="nam" value="2026" min="1">
+            <input type="number" required aria-describedby="loi" id="nam" value="2026" min="1">
             <button type="submit">In lịch</button>
         </form>
-    </div>
+        <p id="loi" role="alert"></p>
+    </main>
     <script src="js/script.js"></script>
 </body>
 </html>

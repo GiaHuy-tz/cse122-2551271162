@@ -1,3 +1,30 @@
+:root {
+    --top: #e3f2fd;
+    --bottom: #fce4ec;
+    --paper: #ffffff;
+    --red: #c62828;
+    --blue: #1565c0;
+    --text: #333333;
+    --border: #bbbbbb;
+    --button: #424242;
+    --hover: #616161;
+}
+
+@media (prefers-color-scheme: dark) {
+    :root {
+        color-scheme: dark;
+        --top: #132537;
+        --bottom: #301f30;
+        --paper: #202733;
+        --red: #ff9696;
+        --blue: #89c6ff;
+        --text: #f4f4f4;
+        --border: #8591a3;
+        --button: #365b86;
+        --hover: #436d9e;
+    }
+}
+
 * {
     margin: 0;
     padding: 0;
@@ -5,7 +32,8 @@
 }
 
 body {
-    background: linear-gradient(180deg, #e3f2fd, #fce4ec);
+    background: linear-gradient(180deg, color-mix(in srgb, var(--top) 92%, transparent),
+        color-mix(in srgb, var(--bottom) 92%, transparent)), url("../images/Nen.gif");
     font-family: Arial, Helvetica, sans-serif;
     min-height: 100vh;
     display: flex;
@@ -15,44 +43,45 @@ body {
 }
 
 .khung-bai {
-    width: 420px;
-    background: rgba(255, 255, 255, 0.94);
+    width: 100%;
+    max-width: 420px;
+    background: var(--paper);
     border-radius: 10px;
     padding: 20px;
     box-shadow: 0 6px 20px rgba(0, 0, 0, 0.12);
 }
 
 .to-lich {
-    border: 1px solid #ccc;
-    background: #ffffff;
+    border: 1px solid var(--border);
+    background: var(--paper);
     text-align: center;
     padding: 18px 10px;
 }
 
 .nam {
-    color: #c62828;
+    color: var(--red);
     font-size: 14px;
 }
 
 .thang {
-    color: #1565c0;
+    color: var(--blue);
     font-size: 18px;
 }
 
 .ngay {
-    color: #c62828;
+    color: var(--red);
     font-size: 52px;
     font-weight: bold;
     line-height: 1.2;
 }
 
 .thu {
-    color: #1565c0;
+    color: var(--blue);
     font-size: 18px;
 }
 
 .chao {
-    color: #c62828;
+    color: var(--red);
     font-size: 17px;
     font-style: italic;
     margin: 16px 0;
@@ -60,7 +89,7 @@ body {
 }
 
 #form-lich {
-    border: 2px solid #1565c0;
+    border: 2px solid var(--blue);
     border-radius: 8px;
     display: flex;
     gap: 10px;
@@ -72,21 +101,23 @@ body {
 
 #form-lich label {
     font-size: 13px;
-    color: #333333;
+    color: var(--text);
 }
 
 #form-lich input {
-    width: 56px;
+    background: var(--paper);
+    color: var(--text);
+    width: 64px;
     padding: 6px 4px;
-    border: 1px solid #bbbbbb;
+    border: 1px solid var(--border);
     border-radius: 4px;
     text-align: center;
     font-size: 14px;
 }
 
 #form-lich button {
-    background: #424242;
-    color: #ffffff;
+    background: var(--button);
+    color: white;
     border: none;
     border-radius: 4px;
     padding: 8px 16px;
@@ -95,5 +126,41 @@ body {
 }
 
 #form-lich button:hover {
-    background: #616161;
+    background: var(--hover);
+}
+#form-lich #nam {
+    width: 84px;
+}
+
+#form-lich :focus-visible {
+    outline: 3px solid var(--blue);
+    outline-offset: 2px;
+}
+
+#loi:not(:empty) {
+    margin-top: 12px;
+    color: var(--red);
+    line-height: 1.5;
+}
+
+@media (max-width: 480px) {
+    body, .khung-bai {
+        padding: 12px;
+    }
+
+    #form-lich {
+        display: grid;
+        grid-template-columns: auto minmax(0, 1fr);
+    }
+
+    #form-lich input, #form-lich #nam, #form-lich button {
+        width: 100%;
+        min-width: 0;
+        min-height: 44px;
+        font-size: 16px;
+    }
+
+    #form-lich button {
+        grid-column: 1 / -1;
+    }
 }
