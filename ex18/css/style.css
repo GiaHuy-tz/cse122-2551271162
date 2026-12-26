@@ -3,56 +3,59 @@
 }
 
 body {
-  font-family: "Segoe UI", Arial, sans-serif;
-  background: #fafafa;
-  color: #333;
+  font-family: "Times New Roman", serif;
+  background: #fff;
+  color: #111;
   line-height: 1.6;
   margin: 0;
-  padding: 30px 15px;
+  padding: 0;
 }
 
 .bai-viet {
-  max-width: 960px;
+  max-width: 756px;
   margin: 0 auto;
-  background: #ffffff;
-  padding: 30px;
-  border-radius: 10px;
-  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.08);
+  background: #fffdfa;
+  padding: 26px 14px 16px;
 }
 
 h1 {
-  text-align: center;
-  color: #E65100;
-  font-size: 30px;
+  font-family: Georgia, serif;
+  line-height: 1.2;
+  color: #ed500e;
+  font-size: 26px;
   font-weight: 700;
-  margin: 0 0 24px;
+  margin: 0 0 14px;
 }
 
 h1 span {
   display: block;
   font-size: 0.6em;
-  font-weight: 600;
-  margin-top: 6px;
+  font-weight: normal;
 }
 
 .cot-bai {
   display: grid;
   grid-template-columns: 2fr 1fr;
-  gap: 24px;
+  gap: 20px;
   align-items: start;
 }
 
 .cot-bai p {
-  margin: 0 0 16px;
+  margin: 0;
   text-align: justify;
+}
+
+.noi-dung p + p {
+  margin-top: 12px;
 }
 
 .cot-bai p:first-of-type::first-letter {
   float: left;
-  font-size: 3em;
+  font-family: Georgia, serif;
+  font-size: 2.5em;
   font-weight: 700;
   line-height: 1;
-  color: #E65100;
+  color: #ed500e;
   padding-right: 8px;
 }
 
@@ -67,14 +70,14 @@ h1 span {
   border: 2px solid #2E7D32;
   background: #f4fbf4;
   border-radius: 8px;
-  padding: 20px 24px;
+  padding: 10px 16px 14px;
 }
 
 .hop-phu h2 {
   color: #2E7D32;
   font-style: italic;
-  font-size: 22px;
-  margin: 0 0 14px;
+  font-size: 17px;
+  margin: 0 0 4px;
 }
 
 .hop-phu ul {
@@ -85,7 +88,7 @@ h1 span {
 }
 
 .hop-phu li {
-  margin-bottom: 8px;
+  line-height: 1.65;
   break-inside: avoid;
 }
 
