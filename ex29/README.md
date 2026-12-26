@@ -27,5 +27,10 @@ ex29/
 - **Mã sinh viên**: `2551271162`
 
 ## Ảnh minh họa
+
+![Trang đầu của bảng điểm với nút Trước bị vô hiệu hóa](images/giao-dien.png)
+
+![Trang 2 sau khi bấm Sau, hiển thị cả hai trạng thái Đạt và Thi lại](images/trang-2.png)
+
 Giao diện gồm thẻ chứa bảng kết quả học tập 5 sinh viên với nhãn trạng thái **Đạt** (`theme-success`) / **Thi lại** (`theme-warning`) và thanh phân trang căn giữa phía dưới.
 *(Ghi chú: Các ID `#nut-truoc`, `#nut-sau` và thuộc tính `data-trang` được giữ theo cấu trúc bài tập.)*

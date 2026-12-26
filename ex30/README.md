@@ -5,7 +5,7 @@ Bài tập tổng hợp xây dựng giao diện bảng điều khiển quản tr
 
 ## Công nghệ
 - **HTML5**: Bố cục ngữ nghĩa với `<aside>`, `<main>`, `<section>`, thuộc tính ARIA cho thanh tiến độ (`role="progressbar"`).
-- **Bootstrap 6 (`6.0.0-alpha.2`)**: `container-fluid`, `row g-0`, `bg-inverse`, `md:col-3`, `card`, `progress`, `list-group`, `badge`.
+- **Bootstrap 6 (`6.0.0-alpha.2`)**: `container-fluid`, `row g-0`, `md:col-3`, `card`, `progress`, `list-group`, `badge`.
 - **CSS3**: Biến `:root` (`--sidebar-width: 230px`, `--progress-height: 6px`), responsive thu gọn sidebar trên màn hình nhỏ (`max-width: 767.98px`), hỗ trợ `:focus-visible` và `@media (prefers-color-scheme: dark)`.
 
 ## Cách chạy
@@ -26,4 +26,11 @@ ex30/
 - **Mã sinh viên**: `2551271162`
 
 ## Ảnh minh họa
-Giao diện gồm thanh bên trái `CSE.TLU Admin` nền tối (`bg-inverse`), 4 thẻ KPI (`Sinh viên: 128`, `Đã nộp: 96`, `Chưa nộp: 32`, `Điểm TB: 7.8`) và khối danh sách `Tiến độ theo chương`.
+
+Trên máy tính, thanh điều hướng nằm bên trái bốn thẻ thống kê và danh sách tiến độ theo chương.
+
+![Bảng điều khiển trên máy tính](images/giao-dien.png)
+
+Trên điện thoại, menu nằm phía trên và các thẻ thống kê xếp thành một cột.
+
+![Bảng điều khiển ở chiều rộng 390 pixel](images/di-dong.png)

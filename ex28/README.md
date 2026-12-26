@@ -30,6 +30,13 @@ ex28/
 - **Mã sinh viên**: `2551271162`
 
 ## Ảnh minh họa
+
+![Trình chiếu điểm đến và nội dung tab Giới thiệu](images/giao-dien.png)
+
+![Nội dung sau khi chọn tab Lịch trình](images/lich-trinh.png)
+
+### Ảnh dùng trong bài
+
 - Vịnh Hạ Long: [1-vinh-ha-long.jpg](images/1-vinh-ha-long.jpg)
 - Hang Sơn Đoòng: [2-son-doong.jpg](images/2-son-doong.jpg)
 - Thác Bản Giốc: [3-thac-ban-gioc.jpg](images/3-thac-ban-gioc.jpg)

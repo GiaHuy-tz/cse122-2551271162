@@ -31,6 +31,13 @@ ex27/
 - **Mã sinh viên**: `2551271162`
 
 ## Ảnh minh họa
+
+![Ba thẻ điểm đến và mục Kinh nghiệm du lịch đang mở](images/giao-dien.png)
+
+![Hộp thoại chi tiết khi chọn Hang Sơn Đoòng](images/chi-tiet.png)
+
+### Ảnh dùng trong bài
+
 - Hang Sơn Đoòng: [2-son-doong.jpg](images/2-son-doong.jpg)
 - Đồng bằng sông Cửu Long: [5-mekong.jpg](images/5-mekong.jpg)
 - Động Phong Nha: [6-phong-nha.jpg](images/6-phong-nha.jpg)
