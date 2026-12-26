@@ -12,11 +12,22 @@ Bài tập tổng hợp xây dựng giao diện bảng điều khiển quản tr
 1. Mở tệp `ex30/index.html` trên trình duyệt hoặc chạy qua **Live Server**.
 2. Kiểm tra bố cục 2 vùng (sidebar + main) trên desktop và bố cục xếp dọc trên màn hình di động (`< 768px`).
 
+Từ thư mục gốc của kho mã, dùng Node.js 22 hoặc mới hơn.
+
+```bash
+node --run lint
+node --run start
+```
+
+Mở http://localhost:5500/ex30/ và nhấn Ctrl+C trong terminal để dừng máy chủ. Cần Internet để tải Bootstrap.
+
 ## Cấu trúc thư mục
 ```text
 ex30/
 ├── index.html
 ├── README.md
+├── js/
+│   └── main.js
 └── css/
     └── style.css
 ```

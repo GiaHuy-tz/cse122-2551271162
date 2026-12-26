@@ -1,6 +1,5 @@
 :root {
     --container-max-width: 960px;
-    --transition-duration: 0.2s;
     --focus-ring-color: #0d6efd;
     --dark-bg: #121417;
     --dark-surface: #1e2228;
@@ -15,7 +14,6 @@
 .page-link:focus-visible {
     outline: 2px solid var(--focus-ring-color);
     outline-offset: 2px;
-    transition: outline-offset var(--transition-duration) ease;
 }
 
 @media (prefers-color-scheme: dark) {
@@ -23,18 +21,29 @@
         color-scheme: dark;
     }
 
-    :root body.bg-1 {
-        background-color: var(--dark-bg) !important;
+    body {
+        background-color: var(--dark-bg);
         color: var(--dark-text);
     }
 
-    :root .card {
-        background-color: var(--dark-surface) !important;
+    .card {
+        background-color: var(--dark-surface);
         color: var(--dark-text);
         border-color: var(--dark-border);
     }
 
-    :root .table {
+    .table {
         color: var(--dark-text);
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    html {
+        scroll-behavior: auto;
+    }
+
+    .page-link, .table td, .table th {
+        transition: none;
+        animation: none;
     }
 }

@@ -10,13 +10,24 @@ Xây dựng trang trình chiếu hình ảnh các điểm đến du lịch sử 
 
 ## Cách chạy
 1. Mở tệp `ex28/index.html` trên trình duyệt hoặc chạy qua **Live Server**.
-2. Quan sát Carousel tự động chuyển slide (`data-bs-autoplay="true"`), thử nút điều hướng và chuyển đổi giữa 3 tab **Giới thiệu**, **Lịch trình**, **Chi phí**.
+2. Quan sát Carousel tự động chuyển slide khi chưa bật chế độ giảm chuyển động, thử nút điều hướng và chuyển đổi giữa 3 tab **Giới thiệu**, **Lịch trình**, **Chi phí**.
+
+Từ thư mục gốc của kho mã, dùng Node.js 22 hoặc mới hơn.
+
+```bash
+node --run lint
+node --run start
+```
+
+Mở http://localhost:5500/ex28/ và nhấn Ctrl+C trong terminal để dừng máy chủ. Cần Internet để tải Bootstrap.
 
 ## Cấu trúc thư mục
 ```text
 ex28/
 ├── index.html
 ├── README.md
+├── js/
+│   └── main.js
 ├── css/
 │   └── style.css
 └── images/

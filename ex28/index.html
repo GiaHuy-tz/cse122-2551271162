@@ -7,18 +7,18 @@
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/css/bootstrap.min.css">
     <link rel="stylesheet" href="css/style.css">
 </head>
-<body class="bg-1">
+<body>
     <main class="container py-7">
         <header>
             <h1 class="text-center fg-primary fw-bold mb-7">Khám phá điểm đến</h1>
         </header>
 
-        <div id="trinh" class="carousel carousel-overlay slide rounded overflow-hidden shadow" data-bs-autoplay="true">
+        <div id="trinh" class="carousel carousel-overlay slide rounded overflow-hidden shadow">
             <div class="carousel-inner">
                 <div class="carousel-item position-relative active">
                     <img decoding="async" fetchpriority="high" src="images/1-vinh-ha-long.jpg" width="620" height="340" class="d-block w-100" alt="Vịnh Hạ Long">
                     <div class="position-absolute bottom-0 start-50 translate-middle-x mb-12 bg-black bg-opacity-50 fg-white text-center rounded px-7 py-3">
-                        <h5>Vịnh Hạ Long</h5>
+                        <h2 class="h5">Vịnh Hạ Long</h2>
                         <p class="mb-0">Kỳ quan thiên nhiên thế giới</p>
                     </div>
                 </div>
@@ -26,7 +26,7 @@
                 <div class="carousel-item position-relative">
                     <img decoding="async" loading="lazy" src="images/2-son-doong.jpg" width="620" height="340" class="d-block w-100" alt="Hang Sơn Đoòng">
                     <div class="position-absolute bottom-0 start-50 translate-middle-x mb-12 bg-black bg-opacity-50 fg-white text-center rounded px-7 py-3">
-                        <h5>Hang Sơn Đoòng</h5>
+                        <h2 class="h5">Hang Sơn Đoòng</h2>
                         <p class="mb-0">Khám phá lòng đất kỳ vĩ</p>
                     </div>
                 </div>
@@ -34,7 +34,7 @@
                 <div class="carousel-item position-relative">
                     <img decoding="async" loading="lazy" src="images/3-thac-ban-gioc.jpg" width="620" height="340" class="d-block w-100" alt="Thác Bản Giốc">
                     <div class="position-absolute bottom-0 start-50 translate-middle-x mb-12 bg-black bg-opacity-50 fg-white text-center rounded px-7 py-3">
-                        <h5>Thác Bản Giốc</h5>
+                        <h2 class="h5">Thác Bản Giốc</h2>
                         <p class="mb-0">Vẻ đẹp biên cương Việt Nam</p>
                     </div>
                 </div>
@@ -73,7 +73,7 @@
             </ul>
         </div>
 
-        <div class="tab-content bg-body border p-7 mt-5 rounded shadow-sm">
+        <div class="tab-content p-7 mt-5 rounded shadow-sm">
             <div class="tab-pane show active" id="t1" role="tabpanel">
                 Hành trình khám phá các danh thắng nổi tiếng Việt Nam với dịch vụ tiêu chuẩn 4 sao.
             </div>
@@ -86,6 +86,7 @@
         </div>
     </main>
 
+    <script src="js/main.js"></script>
     <script type="module" src="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/js/bootstrap.bundle.min.js"></script>
 </body>
 </html>

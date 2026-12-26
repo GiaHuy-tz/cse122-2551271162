@@ -1,0 +1,7 @@
+{
+  "private": true,
+  "scripts": {
+    "start": "node preview.mjs",
+    "lint": "node --check preview.mjs && node --check ex28/js/main.js && node --check ex29/js/main.js && node --check ex30/js/main.js"
+  }
+}

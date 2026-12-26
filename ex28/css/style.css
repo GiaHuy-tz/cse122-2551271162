@@ -1,7 +1,6 @@
 :root {
     --container-max-width: 900px;
     --carousel-img-height: 360px;
-    --transition-duration: 0.3s;
     --focus-ring-color: #0d6efd;
     --dark-bg: #121417;
     --dark-surface: #1e2228;
@@ -11,6 +10,11 @@
 
 .container {
     max-width: var(--container-max-width);
+}
+
+.tab-content {
+    background-color: var(--bs-body-bg, white);
+    border: 1px solid var(--bs-border-color, #dee2e6);
 }
 
 .carousel-item img {
@@ -23,7 +27,6 @@
 .carousel-indicators button:focus-visible {
     outline: 2px solid var(--focus-ring-color);
     outline-offset: 2px;
-    transition: outline-offset var(--transition-duration) ease;
 }
 
 @media (prefers-color-scheme: dark) {
@@ -31,14 +34,25 @@
         color-scheme: dark;
     }
 
-    :root body.bg-1 {
-        background-color: var(--dark-bg) !important;
+    body {
+        background-color: var(--dark-bg);
         color: var(--dark-text);
     }
 
-    :root .tab-content.bg-body {
-        background-color: var(--dark-surface) !important;
+    .tab-content {
+        background-color: var(--dark-surface);
         color: var(--dark-text);
         border-color: var(--dark-border);
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    html {
+        scroll-behavior: auto;
+    }
+
+    .carousel-item, .nav-link, .btn-icon, .carousel-indicators button {
+        transition: none;
+        animation: none;
     }
 }

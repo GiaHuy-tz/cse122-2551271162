@@ -1,7 +1,6 @@
 :root {
     --sidebar-width: 230px;
     --progress-height: 6px;
-    --transition-duration: 0.25s;
     --focus-ring-color: #0d6efd;
     --dark-bg: #121417;
     --dark-surface: #1e2228;
@@ -10,7 +9,13 @@
 }
 
 .sidebar {
+    background-color: #172334;
     width: var(--sidebar-width);
+}
+
+.stat-label {
+    color: #59636e;
+    font-weight: normal;
 }
 
 .progress {
@@ -21,7 +26,6 @@
 .btn-solid:focus-visible {
     outline: 2px solid var(--focus-ring-color);
     outline-offset: 2px;
-    transition: outline-offset var(--transition-duration) ease;
 }
 
 @media (max-width: 767.98px) {
@@ -35,24 +39,35 @@
         color-scheme: dark;
     }
 
-    :root body.bg-1 {
-        background-color: var(--dark-bg) !important;
+    body {
+        background-color: var(--dark-bg);
         color: var(--dark-text);
     }
 
-    :root .card,
-    :root .card-header.bg-white,
-    :root .list-group-item {
-        background-color: var(--dark-surface) !important;
+    .card,
+    .card-header,
+    .list-group-item {
+        background-color: var(--dark-surface);
         color: var(--dark-text);
     }
 
-    :root .fg-3 {
-        color: var(--dark-muted) !important;
+    .stat-label {
+        color: var(--dark-muted);
     }
 }
 
 main :target {
     outline: 2px solid var(--focus-ring-color);
     outline-offset: 3px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    html {
+        scroll-behavior: auto;
+    }
+
+    .nav-link, .btn-solid, .progress-bar {
+        transition: none;
+        animation: none;
+    }
 }

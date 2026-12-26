@@ -7,17 +7,28 @@ Xây dựng bảng kết quả học tập của sinh viên có khả năng cu�
 - **HTML5**: Bảng ngữ nghĩa với `<th scope="col">`, thanh điều hướng phân trang với `aria-label` và `aria-current="page"`.
 - **Bootstrap 6 (`6.0.0-alpha.2`)**: `card`, `badge`, `table`, `table-striped`, `table-hover`, `pagination`.
 - **CSS3**: Biến `:root`, giới hạn `.container` tối đa `960px`, hỗ trợ `:focus-visible` cho `.page-link` và `@media (prefers-color-scheme: dark)`.
-- **JavaScript (ES Module)**: Cập nhật trạng thái trang hiện tại, lớp `.active`, và trạng thái `disabled` của nút Trước/Sau khi người dùng bấm phân trang.
+- **JavaScript**: Cập nhật trạng thái trang hiện tại, lớp `.active`, và trạng thái `disabled` của nút Trước/Sau khi người dùng bấm phân trang.
 
 ## Cách chạy
 1. Mở tệp `ex29/index.html` trên trình duyệt hoặc chạy qua **Live Server**.
 2. Bấm vào các số trang (`1`, `2`, `3`) hoặc nút **Trước** / **Sau** để kiểm tra hiệu ứng chuyển trạng thái phân trang.
+
+Từ thư mục gốc của kho mã, dùng Node.js 22 hoặc mới hơn.
+
+```bash
+node --run lint
+node --run start
+```
+
+Mở http://localhost:5500/ex29/ và nhấn Ctrl+C trong terminal để dừng máy chủ. Cần Internet để tải Bootstrap.
 
 ## Cấu trúc thư mục
 ```text
 ex29/
 ├── index.html
 ├── README.md
+├── js/
+│   └── main.js
 └── css/
     └── style.css
 ```
