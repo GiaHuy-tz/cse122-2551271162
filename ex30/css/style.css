@@ -9,13 +9,7 @@
 }
 
 .sidebar {
-    background-color: #172334;
     width: var(--sidebar-width);
-}
-
-.stat-label {
-    color: #59636e;
-    font-weight: normal;
 }
 
 .progress {
@@ -29,6 +23,11 @@
 }
 
 @media (max-width: 767.98px) {
+    main header {
+        flex-wrap: wrap;
+        gap: 1rem;
+    }
+
     .sidebar {
         width: 100%;
     }
@@ -51,7 +50,7 @@
         color: var(--dark-text);
     }
 
-    .stat-label {
+    .card-body .fg-3 {
         color: var(--dark-muted);
     }
 }

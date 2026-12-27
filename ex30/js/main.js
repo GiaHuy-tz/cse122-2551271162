@@ -6,7 +6,7 @@ function capNhatMenu() {
         link.classList.toggle("bg-primary", chon);
         link.classList.toggle("rounded", chon);
         link.classList.toggle("fg-opacity-50", !chon);
-        if (chon) link.setAttribute("aria-current", "location");
+        if (chon) link.setAttribute("aria-current", "page");
         else link.removeAttribute("aria-current");
     });
 }
