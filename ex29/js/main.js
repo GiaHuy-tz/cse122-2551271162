@@ -1,16 +1,24 @@
 const cacTrang = Array.from(document.querySelectorAll(".pagination .page-item[data-trang]"));
 const nutTruoc = document.getElementById("nut-truoc");
 const nutSau = document.getElementById("nut-sau");
-const hang = document.querySelectorAll("tbody tr");
-const soHangMoiTrang = Math.ceil(hang.length / cacTrang.length);
+function capNhatNut(nut, voHieuHoa) {
+    const link = nut.querySelector(".page-link");
+    nut.classList.toggle("disabled", voHieuHoa);
+    if (voHieuHoa) {
+        link.removeAttribute("href");
+        link.setAttribute("aria-disabled", "true");
+        link.setAttribute("tabindex", "-1");
+    } else {
+        link.setAttribute("href", "#");
+        link.removeAttribute("aria-disabled");
+        link.removeAttribute("tabindex");
+    }
+}
+
 let trangHienTai = 1;
 
 function capNhatTrang(soTrang) {
     trangHienTai = soTrang;
-    hang.forEach((dong, i) => {
-        dong.hidden = Math.floor(i / soHangMoiTrang) + 1 !== soTrang;
-    });
-
     cacTrang.forEach((muc) => {
         const link = muc.querySelector(".page-link");
         const laTrangChon = Number(muc.dataset.trang) === trangHienTai;
@@ -22,12 +30,8 @@ function capNhatTrang(soTrang) {
         }
     });
 
-    const dau = trangHienTai === 1;
-    const cuoi = trangHienTai === cacTrang.length;
-    nutTruoc.classList.toggle("disabled", dau);
-    nutTruoc.querySelector(".page-link").disabled = dau;
-    nutSau.classList.toggle("disabled", cuoi);
-    nutSau.querySelector(".page-link").disabled = cuoi;
+    capNhatNut(nutTruoc, soTrang === 1);
+    capNhatNut(nutSau, soTrang === cacTrang.length);
 }
 
 capNhatTrang(1);

@@ -11,6 +11,10 @@
     max-width: var(--container-max-width);
 }
 
+.table th, .table td {
+    white-space: nowrap;
+}
+
 .page-link:focus-visible {
     outline: 2px solid var(--focus-ring-color);
     outline-offset: 2px;

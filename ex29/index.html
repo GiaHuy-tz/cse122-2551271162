@@ -7,13 +7,13 @@
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/css/bootstrap.min.css">
     <link rel="stylesheet" href="css/style.css">
 </head>
-<body class="py-7">
+<body class="bg-1 py-7">
     <main class="container">
         <div class="card shadow-sm">
             <div class="card-body p-7">
                 <header class="d-flex justify-content-between align-items-center mb-5">
-                    <h1 class="h4 fw-bold mb-0">Bảng kết quả học tập</h1>
-                    <span class="badge badge-lg theme-primary">Học kỳ 2 - 2026</span>
+                    <h4 class="fw-bold mb-0">Bảng kết quả học tập</h4>
+                    <span class="badge badge-lg theme-primary">Học kỳ 2 – 2026</span>
                 </header>
 
                 <div class="table-responsive">
@@ -76,19 +76,19 @@
                 <nav aria-label="Phân trang kết quả học tập">
                     <ul class="pagination justify-content-center mb-0">
                         <li class="page-item disabled" id="nut-truoc">
-                            <button type="button" class="page-link" disabled>Trước</button>
+                            <a class="page-link" aria-disabled="true" tabindex="-1">Trước</a>
                         </li>
                         <li class="page-item active" data-trang="1">
-                            <button type="button" class="page-link" aria-current="page">1</button>
+                            <a href="#" class="page-link" aria-current="page">1</a>
                         </li>
                         <li class="page-item" data-trang="2">
-                            <button type="button" class="page-link">2</button>
+                            <a href="#" class="page-link">2</a>
                         </li>
                         <li class="page-item" data-trang="3">
-                            <button type="button" class="page-link">3</button>
+                            <a href="#" class="page-link">3</a>
                         </li>
                         <li class="page-item" id="nut-sau">
-                            <button type="button" class="page-link">Sau</button>
+                            <a href="#" class="page-link">Sau</a>
                         </li>
                     </ul>
                 </nav>
@@ -97,6 +97,6 @@
     </main>
 
     <script type="module" src="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/js/bootstrap.bundle.min.js"></script>
-    <script defer src="js/main.js"></script>
+    <script type="module" src="js/main.js"></script>
 </body>
 </html>
